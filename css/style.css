@@ -232,7 +232,11 @@ button{ font-family: inherit; cursor: pointer; }
   position: sticky;
   top: 0;
   z-index: 100;
-  padding: 22px 0 0;
+  padding: 14px 0;
+  background: rgba(232,234,243,0.85);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(216,218,231,0.7);
 }
 
 .nav-shell{
@@ -250,7 +254,7 @@ button{ font-family: inherit; cursor: pointer; }
   font-weight: 700;
   font-size: 20px;
   letter-spacing: -0.02em;
-  decoration: none;
+  text-decoration: none;
 }
 
 .brand-mark{
@@ -1230,3 +1234,14 @@ section{ padding: 90px 0; }
 /* utility */
 .mt-64{ margin-top: 64px; }
 .text-center{ text-align: center; margin-left: auto; margin-right: auto; }
+
+/* hero social links (Stage 1 quick fix) */
+.hero-socials{ display:flex; gap:10px; flex-wrap:wrap; margin-top:22px; }
+.hero-socials a{
+  font-size:13px; font-weight:700; letter-spacing:.03em;
+  color:var(--ink); text-decoration:none;
+  background:var(--surface); border:1px solid var(--line);
+  padding:9px 18px; border-radius:var(--radius-full);
+  box-shadow:var(--shadow-soft); transition:background .2s ease,color .2s ease;
+}
+.hero-socials a:hover{ background:var(--ink); color:#fff; }
